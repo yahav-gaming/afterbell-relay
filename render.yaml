@@ -1,0 +1,8 @@
+# Settings for render.com: one free web service, built from the Dockerfile here.
+services:
+  - type: web
+    name: afterbell-relay
+    runtime: docker
+    plan: free
+    region: frankfurt
+    autoDeploy: true
